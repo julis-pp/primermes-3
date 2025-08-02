@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Jorge Humberto 💛</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #ffe6f0;
+      font-family: 'Arial Rounded MT Bold', sans-serif;
+      color: #cc1f4a;
+      text-align: center;
+    }
+    .container {
+      padding: 30px 20px;
+    }
+    .envelope-wrapper {
+      margin: 60px auto 20px;
+      width: 180px;
+      height: 120px;
+      position: relative;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+    .envelope-wrapper:hover {
+      transform: scale(1.05);
+    }
+    .envelope-svg {
+      width: 100%;
+      height: 100%;
+    }
+    .letter {
+      max-width: 600px;
+      margin: 20px auto;
+      background: #fff0f5;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: none;
+      animation: fadeIn 1s ease-in;
+    }
+    .btn {
+      background: #ff8da6;
+      color: white;
+      padding: 12px 18px;
+      margin: 12px;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #e0516d;
+    }
+    .heart::before {
+      content: '❤️ ';
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Para Jorge Humberto 💛</h1>
+    <p>Haz clic en el sobre para abrir tu carta</p>
+    <div class="envelope-wrapper" onclick="abrirCarta()">
+      <svg class="envelope-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+        <rect width="200" height="120" fill="#ffcbd2" rx="10"/>
+        <polygon points="0,0 100,60 200,0" fill="#ffe6f0"/>
+      </svg>
+    </div>
+    <div class="letter" id="carta">
+      <p><strong>Hoy cumplimos un mes</strong> y, aunque no estemos cerca físicamente, siempre estás presente en mis pensamientos y en mi día. A veces me cuesta creer que después de tanto tiempo compartiendo colegio y momentos tan distintos, ahora estemos en esto tan lindo y con lo que estoy tan feliz.</p>
+      <p>Un mes no parece mucho pero contigo ha sido suficiente y más. Te amo, mi vida. Amo cada detalle de ti: escuchar tu voz, escucharte jugar, hacernos preguntas, jugar juntos… Cada momento que paso a tu lado me encanta y lo guardo en mi corazón. Espero que podamos vernos pronto y darte muchos besitos. Te extraño demasiado, mi amor.</p>
+      <p>—Juliana 💛</p>
+
+      <div>
+        <button class="btn heart" onclick="mostrar('gustos')">Cosas que me gustan de ti</button>
+        <button class="btn heart" onclick="mostrar('futuro')">Lo que me emociona del futuro contigo</button>
+        <button class="btn heart" onclick="mostrar('momento')">Mi momento favorito contigo</button>
+        <button class="btn heart" onclick="mostrar('pregunta')">Una pregunta para ti</button>
+        <button class="btn heart" onclick="mostrar('playlist')">Playlist con dedicatoria</button>
+      </div>
+
+      <div id="gustos" style="display:none"><p>Me gusta cómo me haces sentir tranquila, y feliz con esto que tenemos, como a pesar de los miles de pensamientos que tengo siempre se que puedo confiar en ti, Me gusta la forma en la que hablas, me encanta tu voz, me gusta cuando me llamas apodos aunque tambien cuando me llamas por mi nombre, Me gusta tu humor, cómo haces que me ría incluso cuando no estoy de humor, Me gusta tu paciencia, porque me aguantas, Me gustas tú. Tal como eres. Con tus ideas, tus formas raras de contar historias, tus mensajes que a veces llegan tarde, pero que si son tuyos siempre amo.</p></div>
+      <div id="futuro" style="display:none"><p>Me emociona pensar en todo lo que podemos vivir juntos, aunque ahora estemos lejos.
+Me emociona saber que, paso a paso, podemos ir construyendo algo real, basado en confianza y amor
+Me emociona que, aunque hoy sea a distancia, el futuro nos dé la oportunidad de acercarnos más, de descubrir nuevas cosas de nosotros y seguir creciendo juntos, cada dia conozco algo nuevo de ti que solo me hace quererte mas
+me emociona pensar en un futuro juntos, en ti y en mi construyendo esta relacion cada dia mas, espero que tengamos muchos meses mas juntos corazon.</p></div>
+      <div id="momento" style="display:none"><p>es dificil escoger un solo momento favorito contigo, cada momento ah sido tan especial que no podria elegir uno solo, amo cuando nos abrazamos a ver peliculas, ame cuando me diste el corderito, amo tomar contigo, amo tus mensajes de buenas noches, amo jugar cada juego contigo, amo tu emocion cuando hablas de algo que te gusta, amo molestarte, ame el dia del zoologico aunque no me dieras un beso, ame el dia en la piscina, no podria elegir uno solo, porque solo con sentir tu calor y tu olor a mi lado se que ese momento va a quedar grabado en mi, porque te amo.</p></div>
+      <div id="pregunta" style="display:none"><p>¿Qué fue lo primero que pensaste cuando empezamos a hablar como algo más?</p></div>
+      <div id="playlist" style="display:none">
+        <p><strong>Dedicatoria:</strong></p>
+        <p>Hace apenas un mes todo cambió, y aunque todo sucedió tan rápido, se siente tan natural, como si siempre hubieras tenido un lugar en mi vida.</p>
+        <p>Pasamos de ser amigos a algo más profundo, más bonito. Y aunque la distancia a veces se cruce en el camino, nada se compara con lo que siento por ti y ni siquiera kilómetros lograrían que deje de amarte como te amo.</p>
+        <p>Esta playlist es una forma de tenerte cerca, canción por canción, cada canción me recuerda a ti, y me encanta pensar en ti cada vez que escucho una de ellas.</p>
+        <p>Gracias por hacerme feliz, por ser tan tú, por hacer que la distancia se sienta más cerquita.</p>
+        <p>Feliz primer mes (de muchos más espero), mi amor.</p>
+        <p>—Juliana 💛</p>
+        <a href="https://open.spotify.com/playlist/0gH1rIUc7TGLPJ6HiJreCi?si=Db2p9QuMT4GToEb5-YhCfg&pi=RzlGbm2ETcObV" target="_blank">🎵 Escúchala aquí</a>
+      </div>
+    </div>
+  </div>
+  <script>
+    function abrirCarta() {
+      document.getElementById('carta').style.display = 'block';
+    }
+    function mostrar(id) {
+      const secciones = ['gustos', 'futuro', 'momento', 'pregunta', 'playlist'];
+      secciones.forEach(sec => {
+        document.getElementById(sec).style.display = (sec === id) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
